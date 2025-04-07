@@ -1,6 +1,6 @@
 **GenericObjects Wiki**
 
-Welcome to the GenericObjects repository. This project is designed to streamline your Planning Analytics project by providing a ready-to-use collection of reusable tools and processes.
+Welcome to the GenericObjects repository. This is to streamline Planning Analytics dev by providing a ready-to-use collection of reusable tools and processes.
 
 **Purpose**
 
