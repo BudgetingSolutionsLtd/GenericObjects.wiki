@@ -11,7 +11,7 @@
 
 ## }repo_RunOnImport - Create Picklist Cubes
 
-# }repo_Functions
+# Functions
 
 ## }repo_Add Code to Cube Rule
 
