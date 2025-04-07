@@ -7,4 +7,4 @@
 [SYS Quick Cube Creator](SYS Quick Cube Creator)
 
 
-[SYS Quick Cube Creator](SYS Quick cube Creator)
+[SYS Quick Cube Creator](SYS Quick Cube Creator)
