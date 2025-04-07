@@ -1,21 +1,21 @@
-**GenericObjects Wiki**
+# GenericObjects Wiki
 
 Welcome to the GenericObjects repository. This is to streamline Planning Analytics dev by providing a ready-to-use collection of reusable tools and processes.
 
-**Purpose**
+# Purpose
 
 Pre-built objects that save time and effort.
 
-**Key Features**
+# Key Features
 
 
 
-**How to Use**
+# How to Use
 
-* How to connect PA to github
+## Connect PA to github
 
-* PAaaS environment details
+## PAaaS environment details
 
-* Run initialisation processes
+## Run initialisation processes
 
-**How to Contribute**
+# How to Contribute
