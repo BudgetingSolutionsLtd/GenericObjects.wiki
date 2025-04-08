@@ -1,3 +1,32 @@
+# }func_Find and Replace
+
+## Purpose  
+
+Standard find and replace tool that finds a string and replaces it with an input.  
+
+## Syntax 
+
+`RunProcess( '}func_Find and Replace',
+	'pString', <<pString>>,
+	'pFind', <<pFind>>,
+	'pReplace', <<pReplace>> );`  
+`returnString = CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`
+
+## Parameters
+
+`pString`   string to perform the find and replace on.  
+`pFind`   substring that is replaced by pReplace  
+`pReplace`   substring that replaces pFind  
+
+## Example
+`RunProcess( '}func_Find and Replace',
+	'pString', 'Foo Fighters',
+	'pFind', 'Foo',
+	'pReplace', 'Bar' );`  
+`returnString = CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`  
+
+returns `returnString = 'Bar Fighters'`  
+
 # }func_Add Code to Cube Rule
 
 ## Purpose
@@ -14,7 +43,7 @@ blah blah blah blah
 
 ## How to use
 
-# }func_Create Multi-Level Hierarchy From Attribute
+# }func_Create Multi-Level Hierarchy From Attributes
 
 ## Purpose
 
@@ -32,14 +61,3 @@ blah blah blah blah
 
 ## How to use
 
-# }func_Find and Replace
-
-## Purpose
-
-## Syntax 
-`RunProcess( '}func_Find and Replace',
-	'pString', pString,
-	'pFind', pFind,
-	'pReplace', pReplace );`  
-`CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`
-## How to use
