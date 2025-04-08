@@ -32,6 +32,8 @@ returns `returnString = 'Bar Fighters'`
 ## Purpose
 Adds code to the start or end of a cube rule.  
 
+Single quotes in the rule code must be replaced with `' | char(39) | '` 
+
 ## Syntax  
 
 `RunProcess( '}func_Add Code to Cube Rule',`  
