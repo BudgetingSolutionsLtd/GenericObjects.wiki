@@ -6,10 +6,10 @@ Standard find and replace tool that finds a string and replaces it with an input
 
 ## Syntax 
 
-`RunProcess( '}func_Find and Replace',
-	'pString', <<pString>>,
-	'pFind', <<pFind>>,
-	'pReplace', <<pReplace>> );`  
+`RunProcess( '}func_Find and Replace',`  
+`    'pString', pString,`  
+`    'pFind', pFind,`  
+`    'pReplace', pReplace);`  
 `returnString = CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`
 
 ## Parameters
