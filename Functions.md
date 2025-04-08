@@ -50,7 +50,7 @@ Adds code to a cube rule within the specified TM1 instance.
 `    'pLine9', pLine9,`  
 `    'pLine10', pLine10,`  
 `    'pLine11', pLine11,`  
-    `'pLine12', pLine12,`  
+`    'pLine12', pLine12,`  
 `    'pLine13', pLine13,`  
 `    'pLine14', pLine14);`  
 
