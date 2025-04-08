@@ -36,4 +36,10 @@ blah blah blah blah
 
 ## Purpose
 
+## Syntax 
+`RunProcess( '}func_Find and Replace',
+	'pString', pString,
+	'pFind', pFind,
+	'pReplace', pReplace );
+`
 ## How to use
