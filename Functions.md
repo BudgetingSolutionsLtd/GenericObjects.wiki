@@ -1,10 +1,11 @@
 # }func_Find and Replace
 
-## Purpose  
+**Purpose**  
 
 Standard find and replace tool that finds a string and replaces it with an input.  
-
-## Syntax 
+  
+  
+**Syntax** 
 
 `RunProcess( '}func_Find and Replace',`  
 `    'pString', pString,`  
@@ -12,13 +13,14 @@ Standard find and replace tool that finds a string and replaces it with an input
 `    'pReplace', pReplace);`  
 `returnString = CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`
 
-## Parameters
+**Parameters**  
 
 `pString`   string to perform the find and replace on.  
 `pFind`   substring that is replaced by pReplace  
 `pReplace`   substring that replaces pFind  
 
-## Example
+**Example**  
+
 `RunProcess( '}func_Find and Replace',`  
 `	'pString', 'Foo Fighters',`  
 `	'pFind', 'Foo',`  
@@ -29,12 +31,12 @@ returns `returnString = 'Bar Fighters'`
 
 # }func_Add Code to Cube Rule
 
-## Purpose
+**Purpose**
 Adds code to the start or end of a cube rule.  
 
 Single quotes in the rule code must be replaced with `' | char(39) | '` 
 
-## Syntax  
+**Syntax**  
 
 `RunProcess( '}func_Add Code to Cube Rule',`  
 `    'pCubeName', pCubeName,`  
@@ -56,7 +58,7 @@ Single quotes in the rule code must be replaced with `' | char(39) | '`
 `    'pLine13', pLine13,`  
 `    'pLine14', pLine14);`  
 
-## Parameters  
+**Parameters**  
 
 `pCubeName`    
 `pSourceInstance`    
@@ -67,7 +69,7 @@ Single quotes in the rule code must be replaced with `' | char(39) | '`
 `pLine3`    
 `...`  
 
-## Example  
+**Example**  
 
 `RunProcess( '}func_Add Code to Cube Rule',  `  
 `'pCubeName', 'Sales',  `  
@@ -90,25 +92,40 @@ to the start of the Sales cube in the Development database within the Dev instan
 
 # }func_Add Code to TI Process
 
-## Purpose
+**Purpose**  
 
-## How to use
+**Syntax**  
+
+**Parameters**  
+
+**Example**  
 
 # }func_Create Multi-Level Hierarchy From Attributes
 
-## Purpose
+**Purpose**  
 
-## How to use
+**Syntax**  
+
+**Parameters**  
+
+**Example**  
 
 # }func_Create Picklist Cube
 
-## Purpose
+**Purpose**  
 
-## How to use
+**Syntax**  
 
+**Parameters**  
+
+**Example**  
 # }func_CreateHierarchyByAttribute
 
-## Purpose
+**Purpose**  
 
-## How to use
+**Syntax**  
+
+**Parameters**  
+
+**Example**  
 
