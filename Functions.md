@@ -3,7 +3,7 @@
 ## Purpose
 blah blah blah blah
 
-## Related objects
+## Syntax
 
 
 ## How to use
