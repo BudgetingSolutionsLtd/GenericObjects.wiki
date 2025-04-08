@@ -19,10 +19,10 @@ Standard find and replace tool that finds a string and replaces it with an input
 `pReplace`   substring that replaces pFind  
 
 ## Example
-`RunProcess( '}func_Find and Replace',
-	'pString', 'Foo Fighters',
-	'pFind', 'Foo',
-	'pReplace', 'Bar' );`  
+`RunProcess( '}func_Find and Replace',`  
+`	'pString', 'Foo Fighters',`  
+`	'pFind', 'Foo',`  
+`	'pReplace', 'Bar' );`  
 `returnString = CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`  
 
 returns `returnString = 'Bar Fighters'`  
@@ -30,7 +30,7 @@ returns `returnString = 'Bar Fighters'`
 # }func_Add Code to Cube Rule
 
 ## Purpose
-Adds code to a cube rule within the specified TM1 instance.  
+Adds code to the start or end of a cube rule.  
 
 ## Syntax  
 
