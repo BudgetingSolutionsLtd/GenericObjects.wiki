@@ -30,12 +30,70 @@ returns `returnString = 'Bar Fighters'`
 # }func_Add Code to Cube Rule
 
 ## Purpose
-blah blah blah blah
+Adds code to a cube rule within the specified TM1 instance.  
 
-## Syntax
+## Syntax  
 
+`RunProcess( '}func_Add Code to Cube Rule',`  
+`    'pCubeName', pCubeName,`  
+`    'pSourceInstance', pSourceInstance,`  
+`    'pSourceDB', pSourceDB,`  
+`    'pStartEnd', pStartEnd,`  
+`    'pLine1', pLine1,`  
+`    'pLine2', pLine2,`  
+`    'pLine3', pLine3,`  
+`    'pLine4', pLine4,`  
+`    'pLine5', pLine5,`  
+`    'pLine6', pLine6,`  
+`    'pLine7', pLine7,`  
+`    'pLine8', pLine8,`  
+`    'pLine9', pLine9,`  
+`    'pLine10', pLine10,`  
+`    'pLine11', pLine11,`  
+    `'pLine12', pLine12,`  
+`    'pLine13', pLine13,`  
+`    'pLine14', pLine14);`  
 
-## How to use
+## Parameters  
+
+`pCubeName`    
+`pSourceInstance`    
+`pSourceDB`    
+`pStartEnd`    
+`pLine1`    
+`pLine2`    
+`pLine3`    
+`...`  
+
+## Example  
+
+RunProcess( '}func_Add Code to Cube Rule',  
+'pCubeName', 'Sales',  
+'pSourceInstance', 'Dev',  
+'pSourceDB', 'Development',  
+'pStartEnd', 'Start',  
+'pLine1', 'SKIPCHECK;',  
+'pLine2', '',  
+'pLine3', '# Sales Calculation;',  
+'pLine4', '['Revenue'] = N: [Price] * [Quantity];',  
+'pLine5', '',  
+'pLine6', '',  
+'pLine7', '',  
+'pLine8', '',  
+'pLine9', '',  
+'pLine10', '',  
+'pLine11', '',  
+'pLine12', '',  
+'pLine13', '',  
+'pLine14', '' );  
+
+This will add  
+` SKIPCHECK; `  
+` `  
+` # Sales Calculation; `  
+` ['Revenue'] = N: [Price] * [Quantity]; `   
+  
+to the start of the Sales cube within the Development instance.
 
 # }func_Add Code to TI Process
 
