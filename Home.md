@@ -43,7 +43,13 @@ There is no passphrase.
   
 The production version of the repository will be stored in the `main` branch.  
 
+Click `Update` and you will be shown the update plan. 
+
 ![image](https://github.com/user-attachments/assets/814f114f-38b1-4574-94cc-12d68e43379c)
+
+Click `Execute` to import the objects.  
+
+![image](https://github.com/user-attachments/assets/2a368348-b1c6-498c-92b0-f009f1591836)
 
 
 ## PAaaS environment details
