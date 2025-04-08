@@ -67,25 +67,25 @@ Adds code to a cube rule within the specified TM1 instance.
 
 ## Example  
 
-RunProcess( '}func_Add Code to Cube Rule',  
-'pCubeName', 'Sales',  
-'pSourceInstance', 'Dev',  
-'pSourceDB', 'Development',  
-'pStartEnd', 'Start',  
-'pLine1', 'SKIPCHECK;',  
-'pLine2', '',  
-'pLine3', '# Sales Calculation;',  
-'pLine4', '['Revenue'] = N: [Price] * [Quantity];',  
-'pLine5', '',  
-'pLine6', '',  
-'pLine7', '',  
-'pLine8', '',  
-'pLine9', '',  
-'pLine10', '',  
-'pLine11', '',  
-'pLine12', '',  
-'pLine13', '',  
-'pLine14', '' );  
+`RunProcess( '}func_Add Code to Cube Rule',  `  
+`'pCubeName', 'Sales',  `  
+`'pSourceInstance', 'Dev',  `  
+`'pSourceDB', 'Development',  `  
+`'pStartEnd', 'Start',  `  
+`'pLine1', 'SKIPCHECK;',  `  
+`'pLine2', '',  `  
+`'pLine3', '# Sales Calculation;',  `   
+`'pLine4', '['Revenue'] = N: [Price] * [Quantity];',  `  
+`'pLine5', '',  `  
+`'pLine6', '',  `  
+`'pLine7', '',  `  
+`'pLine8', '',  `  
+`'pLine9', '',  `  
+`'pLine10', '',  `  
+`'pLine11', '',  `  
+`'pLine12', '',  `  
+`'pLine13', '',  `  
+`'pLine14', '' );`    
 
 This will add  
 ` SKIPCHECK; `  
@@ -93,7 +93,7 @@ This will add
 ` # Sales Calculation; `  
 ` ['Revenue'] = N: [Price] * [Quantity]; `   
   
-to the start of the Sales cube within the Development instance.
+to the start of the Sales cube in the Development database within the Dev instance.
 
 # }func_Add Code to TI Process
 
