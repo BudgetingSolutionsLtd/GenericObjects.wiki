@@ -76,24 +76,15 @@ Single quotes in the rule code must be replaced with `' | char(39) | '`
 `'pStartEnd', 'Start',  `  
 `'pLine1', 'SKIPCHECK;',  `  
 `'pLine2', '',  `  
-`'pLine3', '# Sales Calculation;',  `   
-`'pLine4', '['Revenue'] = N: [Price] * [Quantity];',  `  
-`'pLine5', '',  `  
-`'pLine6', '',  `  
-`'pLine7', '',  `  
-`'pLine8', '',  `  
-`'pLine9', '',  `  
-`'pLine10', '',  `  
-`'pLine11', '',  `  
-`'pLine12', '',  `  
-`'pLine13', '',  `  
-`'pLine14', '' );`    
+`'pLine3', '# Sales Calculation',  `   
+`'pLine4', '[' | char(39) | 'Revenue' | char(39) | '] = N: [' | char(39) | 'Price' | char(39) | '] * [' | char(39) | 'Quantity' | char(39) | '];');`    
+ 
 
 This will add  
 ` SKIPCHECK; `  
 ` `  
 ` # Sales Calculation; `  
-` ['Revenue'] = N: [Price] * [Quantity]; `   
+` ['Revenue'] = N: ['Price'] * ['Quantity']; `   
   
 to the start of the Sales cube in the Development database within the Dev instance.
 
