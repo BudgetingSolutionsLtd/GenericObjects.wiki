@@ -1,6 +1,10 @@
 # }func_Add Code to Cube Rule
 
 ## Purpose
+blah blah blah blah
+
+## Related objects
+
 
 ## How to use
 
