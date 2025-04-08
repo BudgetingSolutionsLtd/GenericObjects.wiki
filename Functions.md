@@ -37,10 +37,9 @@ blah blah blah blah
 ## Purpose
 
 ## Syntax 
-`RunProcess( '}func_Find and Replace',  
-	'pString', pString,  
-	'pFind', pFind,  
-	'pReplace', pReplace );  
-CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );
-`
+`RunProcess( '}func_Find and Replace',
+	'pString', pString,
+	'pFind', pFind,
+	'pReplace', pReplace );`  
+`CellGetS( 'SYS Process Logging', '}func_Find and Replace', 'Return string' );`
 ## How to use
