@@ -17,6 +17,8 @@ Pre-built objects that save time and effort.
 
 ## Run initialisation processes
 
+## Snippets
+
 # General Principles 
 
 # How to Contribute
