@@ -2,6 +2,7 @@
 
 Welcome to the GenericObjects repository. This is to streamline Planning Analytics dev by providing a ready-to-use collection of reusable tools and processes.
 
+
 # Purpose
 
 Pre-built objects that save time and effort.
